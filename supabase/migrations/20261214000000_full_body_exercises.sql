@@ -1,2 +1,0 @@
--- Expand the allowed exercise IDs without modifying any existing records or RLS policies.
-alter table public.office_move_logs drop constraint office_move_logs_exercise_id_check, add constraint office_move_logs_exercise_id_check check (exercise_id in ('march','squat','push','balance','row','break','walk','hinge','rotate','carry','calf','split','curl','stairs','evening','hip_abduction','wall_plank','step_up','suitcase','scaption','triceps'));
