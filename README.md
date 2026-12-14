@@ -1,8 +1,6 @@
 # Office Move
 
-Static HTML app with preconfigured Supabase authentication and exercise-history sync. No build step or environment variables are needed.
+A standalone movement guide with 21 illustrated exercises, movement inspiration, and health-benefit information. No account, database, analytics, or build dependencies are required.
 
-## Vercel
-Import this repository, use framework preset Other, root directory `./`, leave build command and output directory at defaults, and deploy. Sign in using the private Supabase user you created. Test a completed exercise on one device, then sign in on the other and choose Sync now. Settings are device-local.
-
-Only the public Supabase client key is embedded. Never add a password or service-role key to the repository.
+## Deployment
+Open `index.html` locally or deploy the repository to Vercel using the Other framework preset and default root directory. All illustrations are embedded in the HTML. No environment variables are required.
